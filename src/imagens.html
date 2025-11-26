@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Princesa Hellen 💖</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff7a7a, #ffb3c6, #ffd3dd);
+            background-size: 400% 400%;
+            animation: bgMove 10s ease infinite;
+            font-family: "Poppins", sans-serif;
+            color: #fff;
+            text-align: center;
+        }
+
+        @keyframes bgMove {
+            0% {background-position: 0 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0 50%;}
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-top: 40px;
+            text-shadow: 0 0 15px rgba(255,255,255,0.8);
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            margin: 40px auto;
+            width: 90%;
+            max-width: 450px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 25px;
+            backdrop-filter: blur(10px);
+            animation: fadeIn 2s ease forwards;
+            opacity: 0;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(255, 0, 102, 0.5);
+            transition: transform 0.4s ease, filter 0.4s ease;
+        }
+
+        .card img:hover {
+            transform: scale(1.05);
+            filter: brightness(1.2);
+        }
+
+        @keyframes fadeIn {
+            to {opacity: 1; transform: translateY(0);}
+        }
+
+        /* Botão da surpresa */
+        #surpresa-btn {
+            margin-top: 30px;
+            padding: 15px 25px;
+            background: #ff4d6d;
+            border: none;
+            border-radius: 15px;
+            color: white;
+            font-size: 1.3rem;
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(255, 0, 72, 0.7);
+            transition: 0.2s;
+        }
+
+        #surpresa-btn:hover {
+            transform: scale(1.08);
+        }
+
+        #mensagem-secreta {
+            display: none;
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            margin: 25px auto;
+            width: 80%;
+            border-radius: 20px;
+            font-size: 1.5rem;
+            backdrop-filter: blur(5px);
+        }
+
+        /* Botão de música */
+        #music-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 15px 20px;
+            border-radius: 15px;
+            background: #ff4d6d;
+            border: none;
+            color: white;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(255,0,80,0.6);
+        }
+
+        /* Corações caindo */
+        .heart {
+            position: fixed;
+            top: -10px;
+            color: #ff1e57;
+            font-size: 20px;
+            animation: fall linear infinite;
+            z-index: 9999;
+        }
+
+        @keyframes fall {
+            0% {transform: translateY(0) rotate(0deg);}
+            100% {transform: translateY(120vh) rotate(360deg); opacity: 0;}
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Essa é a minha princesa, minha garotinha Hellen 💖</h1>
+    <p>Ela é a garota que tem o meu coração.</p>
+
+    <div class="card">
+        <img src="./Hellen/hellen.jpg">
+    </div>
+
+    <h1>Essa é a minha vida</h1>
+    <p>Ela que me tem por completo.</p>
+    <div class="card">
+        <<img src="./Hellen/hellen1.jpg">
+    </div>
+
+    <h1>Meu mundo</h1>
+    <p>Sempre que estou mal eu corro pra ela.</p>
+    <div class="card">
+      <img src="./Hellen/hellen2.jpg">
+    </div>
+
+    <h1>Ela é a minha luz</h1>
+    <p>Ela que me traz felicidade.</p>
+    <div class="card">
+       <img src="./Hellen/hellen3.jpg">
+    </div>
+
+    <h1>Minha futura esposa</h1>
+    <p>É com ela que vou construir uma família.</p>
+    <div class="card">
+     <img src="./Hellen/hellen4.jpg">
+    </div>
+
+    <h1>Minha melhor amiga</h1>
+    <p>Ela é quem eu confio meus sentimentos.</p>
+    <div class="card">
+    <img src="./Hellen/hellen5.jpg">
+    </div>
+
+    <h1>Essa é minha neném</h1>
+    <p>E eu vou sempre cuidar.</p>
+    <div class="card">
+     <img src="./Hellen/hellen6.jpg">
+    </div>
+
+    <h1>Ela é a minha promessa</h1>
+    <p>Deus me deu o melhor presente de todos.</p>
+    <div class="card">
+     <img src="./Hellen/hellen7.jpg">
+    </div>
+
+    <!-- BOTÃO SURPRESA -->
+    <button id="surpresa-btn">Clique aqui, meu amor 💗</button>
+
+    <div id="mensagem-secreta">
+        Hellen… 💖<br><br>
+        <strong>Quer viver a vida toda comigo? 💍🥺</strong>
+    </div>
+
+    <!-- Música -->
+    <audio id="music" src="/src/itsyou.mp3.mp3"></audio>
+    <button id="music-btn">Tocar música 🎵</button>
+
+    <script>
+        // Botão surpresa
+        document.getElementById("surpresa-btn").onclick = function() {
+            let m = document.getElementById("mensagem-secreta");
+            m.style.display = m.style.display === "block" ? "none" : "block";
+        }
+
+        // Música
+        const music = document.getElementById("music");
+        const musicBtn = document.getElementById("music-btn");
+        let playing = false;
+
+        musicBtn.onclick = () => {
+            if (!playing) {
+                music.play();
+                musicBtn.innerText = "Pausar música ⏸️";
+                playing = true;
+            } else {
+                music.pause();
+                musicBtn.innerText = "Tocar música 🎵";
+                playing = false;
+            }
+        };
+
+        // Corações caindo
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerText = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = 3 + Math.random() * 2 + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => heart.remove(), 5000);
+        }
+
+        setInterval(createHeart, 300);
+    </script>
+
+</body>
+</html>
